@@ -47,7 +47,7 @@ vendor/bin/typo3 widerrufsbutton:liste --loeschen-aelter-als=1095  # Tage; Frist
 
 ## Geprüft
 
-Am 26.12.2026 mit TYPO3 13.4.42 und 14.3.14 (Composer, PHP 8.3, SQLite): Formular, Fehlermeldungen und Erfolgsseite bei 320 und 1280 px mit axe (einziger Hinweis: fehlende H1, siehe Schritt 2), deutsche und englische Fassung, Mailausfall, Datenbankausfall, Limit, HTML in den Eingaben, Backend-Liste. Nicht geprüft: Installation ohne Composer, andere Datenbanken, Mehrfach-Domains.
+Am 26.12.2026 mit TYPO3 13.4.42 und 14.3.14 (Composer, PHP 8.3, SQLite; Einbau und Absenden mit 13.4 auch auf MariaDB 11): Formular, Fehlermeldungen und Erfolgsseite bei 320 und 1280 px mit axe (einziger Hinweis: fehlende H1, siehe Schritt 2), deutsche und englische Fassung, Mailausfall, Datenbankausfall, Limit, HTML in den Eingaben, Backend-Liste. Nicht geprüft: Installation ohne Composer, PostgreSQL, Mehrfach-Domains.
 
 Ihre fertige Seite prüft der kostenlose [Widerrufsbutton-Prüfer](https://bfsgradar.de/tools/widerrufsbutton-pruefen?utm_source=github), für localhost und CI gibt es [pruefen.mjs](https://github.com/bfsgradar/widerrufsbutton#selbsttest-für-jeden-shop-localhost-staging-ci). Ob Sie den Button brauchen, steht im [Ratgeber](https://bfsgradar.de/ratgeber/widerrufsbutton-onlineshop?utm_source=github#digital).
 
