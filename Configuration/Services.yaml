@@ -1,0 +1,15 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Bfsgradar\Widerrufsbutton\:
+    resource: '../Classes/*'
+
+  Bfsgradar\Widerrufsbutton\Command\WiderrufeCommand:
+    tags:
+      - name: console.command
+        command: 'widerrufsbutton:liste'
+        description: 'Eingegangene Widerrufe anzeigen, Eingangsbestätigung nachsenden, alte Einträge löschen'
+        schedulable: true

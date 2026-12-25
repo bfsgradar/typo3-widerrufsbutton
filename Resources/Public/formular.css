@@ -1,0 +1,6 @@
+.widerruf-seite{max-width:36rem;color:#1a1a1a;background:#fff}
+.widerruf-seite label{display:block;margin-top:1rem;font-weight:600}
+.widerruf-seite input,.widerruf-seite textarea{box-sizing:border-box;width:100%;min-height:44px;padding:.5rem;font:inherit;color:inherit;background:#fff;border:1px solid #595959}
+.widerruf-seite button{margin-top:1.25rem;min-height:44px;padding:.5rem 1.25rem;font:inherit;font-weight:600;color:#fff;background:#1a56db;border:0;cursor:pointer}
+.widerruf-seite .widerruf-fehler,.widerruf-seite .widerruf-fehler a{color:#b00020}
+.widerruf-seite :focus-visible{outline:3px solid #1a56db;outline-offset:2px}

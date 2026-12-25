@@ -1,0 +1,34 @@
+categories:
+  widerruf:
+    label: 'Widerrufsbutton'
+
+settings:
+  widerruf.seite:
+    category: widerruf
+    label: 'Seite mit dem Formular (UID)'
+    description: 'Ziel des Footer-Links lib.widerrufslink'
+    type: int
+    default: 0
+  widerruf.firma:
+    category: widerruf
+    label: 'Name des Unternehmens'
+    description: 'Erscheint im Formular und in der Eingangsbestätigung. Leer: Website-Titel'
+    type: string
+    default: ''
+  widerruf.mailAn:
+    category: widerruf
+    label: 'Interne Meldung an'
+    description: 'E-Mail-Adresse für neue Widerrufe. Leer: Absenderadresse der TYPO3-Installation'
+    type: string
+    default: ''
+  widerruf.zeitzone:
+    category: widerruf
+    label: 'Zeitzone für Datum und Uhrzeit'
+    type: string
+    default: 'Europe/Berlin'
+  widerruf.limit:
+    category: widerruf
+    label: 'Automatische Mails je IP-Adresse und Stunde'
+    description: 'Darüber wird weiter gespeichert, aber nicht mehr automatisch bestätigt'
+    type: int
+    default: 10

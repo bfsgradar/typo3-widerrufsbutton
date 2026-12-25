@@ -1,0 +1,20 @@
+{
+    "name": "bfsgradar/typo3-widerrufsbutton",
+    "description": "Widerrufsbutton nach § 356a BGB für TYPO3: barrierefreies Formular, Speicherung mit Zeitstempel, sofortige Eingangsbestätigung. EU withdrawal button (Art. 11a Directive 2011/83/EU) for TYPO3.",
+    "type": "typo3-cms-extension",
+    "license": "GPL-2.0-or-later",
+    "keywords": ["typo3", "widerrufsbutton", "widerruf", "356a BGB", "withdrawal button", "accessibility", "wcag"],
+    "homepage": "https://bfsgradar.de/ratgeber/widerrufsbutton-onlineshop",
+    "authors": [{ "name": "BFSG-Radar", "homepage": "https://bfsgradar.de" }],
+    "support": { "issues": "https://github.com/bfsgradar/typo3-widerrufsbutton/issues" },
+    "require": {
+        "php": ">=8.2",
+        "typo3/cms-core": "^13.4 || ^14.3",
+        "typo3/cms-extbase": "^13.4 || ^14.3",
+        "typo3/cms-fluid": "^13.4 || ^14.3",
+        "typo3/cms-frontend": "^13.4 || ^14.3",
+        "typo3/cms-fluid-styled-content": "^13.4 || ^14.3"
+    },
+    "autoload": { "psr-4": { "Bfsgradar\\Widerrufsbutton\\": "Classes/" } },
+    "extra": { "typo3/cms": { "extension-key": "widerrufsbutton" } }
+}

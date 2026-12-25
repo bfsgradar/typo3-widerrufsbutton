@@ -1,0 +1,29 @@
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+<f:asset.css identifier="widerrufsbutton" href="EXT:widerrufsbutton/Resources/Public/formular.css" />
+<div class="widerruf-seite" id="widerruf">
+<f:if condition="{erfolg}">
+<f:then><p role="status">{erfolg}</p></f:then>
+<f:else>
+<p>{t.einleitung}</p>
+<f:if condition="{stoerung}"><p class="widerruf-fehler" role="alert">{stoerung}</p></f:if>
+<f:if condition="{fehler}">
+<div class="widerruf-fehler" role="alert"><p><strong>{t.fehler_liste}</strong></p><ul><f:for each="{fehler}" as="text" key="feld"><li><a href="{ziel}#widerruf-{feld}">{text}</a></li></f:for></ul></div>
+</f:if>
+<form method="post" action="{ziel}#widerruf" novalidate="novalidate">
+<f:for each="{felder}" as="f">
+<label for="widerruf-{f.name}">{f.label}</label>
+<f:if condition="{f.fehler}">
+<f:then><input id="widerruf-{f.name}" name="widerruf[{f.name}]" type="{f.typ}" value="{f.wert}" autocomplete="{f.auto}" required="required" aria-invalid="true" aria-describedby="widerruf-{f.name}-fehler">
+<p class="widerruf-fehler" id="widerruf-{f.name}-fehler">{f.fehler}</p></f:then>
+<f:else><input id="widerruf-{f.name}" name="widerruf[{f.name}]" type="{f.typ}" value="{f.wert}" autocomplete="{f.auto}" required="required"></f:else>
+</f:if>
+</f:for>
+<label for="widerruf-umfang">{t.umfang}</label>
+<textarea id="widerruf-umfang" name="widerruf[umfang]" rows="3">{daten.umfang}</textarea>
+<div hidden="hidden"><label for="widerruf-website">{t.leer_lassen}</label><input id="widerruf-website" name="widerruf[website]" tabindex="-1" autocomplete="off"></div>
+<button type="submit">{t.button}</button>
+</form>
+</f:else>
+</f:if>
+</div>
+</html>

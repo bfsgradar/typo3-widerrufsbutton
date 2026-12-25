@@ -1,0 +1,9 @@
+# Footer-Link, in Fluid: <f:cObject typoscriptObjectPath="lib.widerrufslink" />
+lib.widerrufslink = TEXT
+lib.widerrufslink {
+  data = LLL:EXT:widerrufsbutton/Resources/Private/Language/locallang.xlf:link
+  htmlSpecialChars = 1
+  typolink.parameter = {$widerruf.seite}
+  typolink.ATagParams = class="widerruf-link" style="display:inline-block;padding:.6em 1em;border:2px solid #1a56db;border-radius:4px;background:#fff;color:#1a56db;font-weight:600;text-decoration:none"
+  if.isTrue = {$widerruf.seite}
+}

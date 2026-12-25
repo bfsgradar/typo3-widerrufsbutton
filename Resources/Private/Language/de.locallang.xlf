@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="de" datatype="plaintext" original="messages" product-name="widerrufsbutton">
+    <body>
+      <trans-unit id="link" resname="link"><source>Withdraw from contract here</source><target>Vertrag widerrufen</target></trans-unit>
+      <trans-unit id="titel" resname="titel"><source>Withdraw from contract</source><target>Vertrag widerrufen</target></trans-unit>
+      <trans-unit id="button" resname="button"><source>Confirm withdrawal</source><target>Widerruf bestätigen</target></trans-unit>
+      <trans-unit id="einleitung" resname="einleitung"><source>Use this form to withdraw from your contract with %s. You do not have to give a reason.</source><target>Hier widerrufen Sie Ihren Vertrag mit %s. Eine Begründung ist nicht nötig.</target></trans-unit>
+      <trans-unit id="fehler_liste" resname="fehler_liste"><source>Please check your details:</source><target>Bitte prüfen Sie Ihre Angaben:</target></trans-unit>
+      <trans-unit id="name" resname="name"><source>Your name (required)</source><target>Ihr Name (Pflicht)</target></trans-unit>
+      <trans-unit id="name_fehlt" resname="name_fehlt"><source>Please enter your name.</source><target>Bitte geben Sie Ihren Namen ein.</target></trans-unit>
+      <trans-unit id="vertrag" resname="vertrag"><source>Order or contract number (required)</source><target>Bestell- oder Vertragsnummer (Pflicht)</target></trans-unit>
+      <trans-unit id="vertrag_fehlt" resname="vertrag_fehlt"><source>Please enter your order or contract number.</source><target>Bitte geben Sie Ihre Bestell- oder Vertragsnummer ein.</target></trans-unit>
+      <trans-unit id="email" resname="email"><source>Email for the acknowledgement of receipt (required)</source><target>E-Mail für die Eingangsbestätigung (Pflicht)</target></trans-unit>
+      <trans-unit id="email_fehlt" resname="email_fehlt"><source>Please enter a valid email address, e.g. name@example.com.</source><target>Bitte geben Sie eine gültige E-Mail-Adresse ein, z. B. name@beispiel.de.</target></trans-unit>
+      <trans-unit id="umfang" resname="umfang"><source>What are you withdrawing from? (optional, empty = entire contract)</source><target>Was widerrufen Sie? (freiwillig, leer = gesamter Vertrag)</target></trans-unit>
+      <trans-unit id="leer_lassen" resname="leer_lassen"><source>Please leave empty</source><target>Bitte leer lassen</target></trans-unit>
+      <trans-unit id="stoerung" resname="stoerung"><source>We could not save your withdrawal. Please try again or send us an email.</source><target>Ihr Widerruf konnte gerade nicht gespeichert werden. Bitte versuchen Sie es erneut oder schreiben Sie uns eine E-Mail.</target></trans-unit>
+      <trans-unit id="eingegangen" resname="eingegangen"><source>We received your withdrawal on %s.</source><target>Ihr Widerruf ist am %s eingegangen.</target></trans-unit>
+      <trans-unit id="mail_unterwegs" resname="mail_unterwegs"><source>The acknowledgement of receipt is on its way to %s.</source><target>Die Eingangsbestätigung ist unterwegs an %s.</target></trans-unit>
+      <trans-unit id="mail_folgt" resname="mail_folgt"><source>We will send you the acknowledgement of receipt separately.</source><target>Die Eingangsbestätigung schicken wir Ihnen gesondert zu.</target></trans-unit>
+      <trans-unit id="datumsformat" resname="datumsformat"><source>j F Y \a\t H:i T</source><target>d.m.Y \u\m H:i \U\h\r</target></trans-unit>
+      <trans-unit id="mail_betreff" resname="mail_betreff"><source>Acknowledgement of your withdrawal – %s</source><target>Eingangsbestätigung Ihres Widerrufs – %s</target></trans-unit>
+      <trans-unit id="mail_anrede" resname="mail_anrede"><source>Hello %s,</source><target>Guten Tag %s,</target></trans-unit>
+      <trans-unit id="mail_eingang" resname="mail_eingang"><source>We received your withdrawal on %s.</source><target>Ihr Widerruf ist am %s bei uns eingegangen.</target></trans-unit>
+      <trans-unit id="mail_inhalt" resname="mail_inhalt"><source>Content of your statement:</source><target>Inhalt Ihrer Erklärung:</target></trans-unit>
+      <trans-unit id="mail_name" resname="mail_name"><source>Name</source><target>Name</target></trans-unit>
+      <trans-unit id="mail_vertrag" resname="mail_vertrag"><source>Order or contract number</source><target>Bestell- oder Vertragsnummer</target></trans-unit>
+      <trans-unit id="mail_email" resname="mail_email"><source>Email</source><target>E-Mail</target></trans-unit>
+      <trans-unit id="mail_umfang" resname="mail_umfang"><source>Scope</source><target>Umfang</target></trans-unit>
+      <trans-unit id="mail_alles" resname="mail_alles"><source>entire contract</source><target>gesamter Vertrag</target></trans-unit>
+      <trans-unit id="mail_weiter" resname="mail_weiter"><source>Our withdrawal policy explains the next steps.</source><target>Wie es weitergeht, steht in unserer Widerrufsbelehrung.</target></trans-unit>
+      <trans-unit id="mail_gruss" resname="mail_gruss"><source>Kind regards</source><target>Freundliche Grüße</target></trans-unit>
+      <trans-unit id="intern_betreff" resname="intern_betreff"><source>New withdrawal – %s</source><target>Neuer Widerruf – %s</target></trans-unit>
+      <trans-unit id="intern_betreff_offen" resname="intern_betreff_offen"><source>New withdrawal – %s (acknowledgement still to be sent)</source><target>Neuer Widerruf – %s (Eingangsbestätigung noch senden)</target></trans-unit>
+      <trans-unit id="intern_offen" resname="intern_offen"><source>The acknowledgement was NOT sent automatically. Please check and send it with "vendor/bin/typo3 widerrufsbutton:liste --bestaetigen=%s".</source><target>Die Eingangsbestätigung wurde NICHT automatisch gesendet. Bitte prüfen und mit „vendor/bin/typo3 widerrufsbutton:liste --bestaetigen=%s“ nachsenden.</target></trans-unit>
+      <trans-unit id="plugin" resname="plugin"><source>Withdrawal button: form</source><target>Widerrufsbutton: Formular „Vertrag widerrufen“</target></trans-unit>
+      <trans-unit id="plugin_beschreibung" resname="plugin_beschreibung"><source>Electronic withdrawal function with storage and acknowledgement of receipt</source><target>Elektronische Widerrufsfunktion nach § 356a BGB mit Speicherung und Eingangsbestätigung</target></trans-unit>
+      <trans-unit id="tabelle" resname="tabelle"><source>Withdrawal</source><target>Widerruf</target></trans-unit>
+      <trans-unit id="feld_eingang" resname="feld_eingang"><source>Received</source><target>Eingegangen</target></trans-unit>
+      <trans-unit id="feld_bestaetigt" resname="feld_bestaetigt"><source>Acknowledgement sent (empty = still open)</source><target>Eingangsbestätigung verschickt (leer = noch offen)</target></trans-unit>
+      <trans-unit id="feld_verdacht" resname="feld_verdacht"><source>Possible spam: please check and acknowledge yourself</source><target>Spam-Verdacht: bitte selbst prüfen und bestätigen</target></trans-unit>
+      <trans-unit id="feld_sprache" resname="feld_sprache"><source>Language</source><target>Sprache</target></trans-unit>
+    </body>
+  </file>
+</xliff>
