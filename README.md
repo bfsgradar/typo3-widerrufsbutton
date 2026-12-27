@@ -2,7 +2,7 @@
 
 Elektronische Widerrufsfunktion für TYPO3-Websites, die Verträge mit Verbrauchern online schließen, zum Beispiel Shops, Kursbuchungen, Mitgliedschaften und Abos: Footer-Link „Vertrag widerrufen“, barrierefreies Formular, Speicherung mit Zeitstempel, sofortige Eingangsbestätigung per E-Mail. Für TYPO3 13.4 und 14.3, PHP ab 8.2, GPL-2.0-or-later.
 
-*English: EU withdrawal button (Art. 11a Directive 2011/83/EU) for TYPO3. Form, storage with timestamp, immediate acknowledgement by email. Frontend texts in German and English, chosen by the site language. Setup: install, add the site set, place the content element, set the page UID, output `lib.widerrufslink` in your footer.*
+*English: EU withdrawal button (Art. 11a Directive 2011/83/EU) for TYPO3, with German and English frontend texts. [README in English](README.en.md)*
 
 ![Formular „Vertrag widerrufen“ mit den Feldern Name, Bestell- oder Vertragsnummer, E-Mail und Umfang sowie dem Button „Widerruf bestätigen“](docs/formular.png)
 
