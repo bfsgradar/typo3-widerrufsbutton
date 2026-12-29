@@ -55,6 +55,10 @@ Ihre fertige Seite prüft der kostenlose [Widerrufsbutton-Prüfer](https://bfsgr
 
 Der kostenlose [Referenz-Check](https://bfsgradar.de/agenturen/referenz-check?utm_source=github) sucht den Button in bis zu 10 Shops auf einmal und prüft sie auf Barrierefreiheit. Vorlagen für Angebot und Abnahmeprotokoll gibt es kostenpflichtig im [Agentur-Kit](https://bfsgradar.de/agentur-kit?utm_source=github#widerrufsbutton) (49 € netto).
 
+## Kündigungsbutton
+
+Bei Abos, Mitgliedschaften und anderen laufenden Verträgen brauchen Sie meist auch „Verträge hier kündigen“ (§ 312k BGB). Dafür gibt es die Schwester-Erweiterung [bfsgradar/typo3-kuendigungsbutton](https://github.com/bfsgradar/typo3-kuendigungsbutton).
+
 ## Hinweis
 
 Technische Vorlage ohne Gewähr und keine Rechtsberatung. Texte und Ablauf stimmen Sie mit Ihrem Rechtstexte-Anbieter ab. In Österreich gilt § 13a FAGG; dort heißt das Widerrufsrecht Rücktrittsrecht, passen Sie die Texte über `locallangXMLOverride` an.

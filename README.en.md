@@ -51,6 +51,10 @@ On 26 December 2026 with TYPO3 13.4.42 and 14.3.14 (Composer, PHP 8.3, SQLite; s
 
 Our free [checker](https://bfsgradar.de/tools/widerrufsbutton-pruefen?utm_source=github#check-en) tests your public page and recognises the labels in all 24 languages.
 
+## Cancellation button
+
+For subscriptions and other ongoing contracts, German law also requires a cancellation button (§ 312k BGB): [bfsgradar/typo3-kuendigungsbutton](https://github.com/bfsgradar/typo3-kuendigungsbutton).
+
 ## Note
 
 Technical template without warranty, not legal advice. Maintained by [BFSG-Radar](https://bfsgradar.de/?utm_source=github). Please report bugs as an issue.

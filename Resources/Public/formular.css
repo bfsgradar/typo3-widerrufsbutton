@@ -4,3 +4,4 @@
 .widerruf-seite button{margin-top:1.25rem;min-height:44px;padding:.5rem 1.25rem;font:inherit;font-weight:600;color:#fff;background:#1a56db;border:0;cursor:pointer}
 .widerruf-seite .widerruf-fehler,.widerruf-seite .widerruf-fehler a{color:#b00020}
 .widerruf-seite :focus-visible{outline:3px solid #1a56db;outline-offset:2px}
+.widerruf-seite .widerruf-fehler li a{display:inline-block;min-height:24px;line-height:1.5;padding:.125rem 0}
