@@ -59,6 +59,8 @@ Der kostenlose [Referenz-Check](https://bfsgradar.de/agenturen/referenz-check?ut
 
 Bei Abos, Mitgliedschaften und anderen laufenden Verträgen brauchen Sie meist auch „Verträge hier kündigen“ (§ 312k BGB). Dafür gibt es die Schwester-Erweiterung [bfsgradar/typo3-kuendigungsbutton](https://github.com/bfsgradar/typo3-kuendigungsbutton).
 
+Ebenfalls von uns: die [Barrierefreiheitserklärung für TYPO3](https://github.com/bfsgradar/typo3-barrierefreiheitserklaerung) (§ 14 BFSG, Inhaltselement und Footer-Link).
+
 ## Hinweis
 
 Technische Vorlage ohne Gewähr und keine Rechtsberatung. Texte und Ablauf stimmen Sie mit Ihrem Rechtstexte-Anbieter ab. In Österreich gilt § 13a FAGG; dort heißt das Widerrufsrecht Rücktrittsrecht, passen Sie die Texte über `locallangXMLOverride` an.
