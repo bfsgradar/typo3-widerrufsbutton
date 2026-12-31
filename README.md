@@ -61,6 +61,10 @@ Bei Abos, Mitgliedschaften und anderen laufenden Verträgen brauchen Sie meist a
 
 Ebenfalls von uns: die [Barrierefreiheitserklärung für TYPO3](https://github.com/bfsgradar/typo3-barrierefreiheitserklaerung) (§ 14 BFSG, Inhaltselement und Footer-Link).
 
+## Verwandt
+
+- [Bilder ohne Alternativtext](https://github.com/bfsgradar/typo3-alternativtexte): Dashboard-Widget für TYPO3
+
 ## Hinweis
 
 Technische Vorlage ohne Gewähr und keine Rechtsberatung. Texte und Ablauf stimmen Sie mit Ihrem Rechtstexte-Anbieter ab. In Österreich gilt § 13a FAGG; dort heißt das Widerrufsrecht Rücktrittsrecht, passen Sie die Texte über `locallangXMLOverride` an.
